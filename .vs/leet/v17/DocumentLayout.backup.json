@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\timeHandler.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\private\\timeHandler.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -37,10 +41,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\gameEvents.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\private\\gameEvents.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\scoreManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -98,7 +98,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 19,
+          "SelectedChildIndex": 21,
           "Children": [
             {
               "$type": "Document",
@@ -138,7 +138,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "gameEvents.cpp",
               "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\gameEvents.cpp",
               "RelativeDocumentMoniker": "scripts\\private\\gameEvents.cpp",
@@ -162,7 +162,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "sequencer.cpp",
               "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\sequencer.cpp",
               "RelativeDocumentMoniker": "scripts\\private\\sequencer.cpp",
@@ -174,7 +174,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "highscore.txt",
               "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\cache\\highscore.txt",
               "RelativeDocumentMoniker": "cache\\highscore.txt",
@@ -198,7 +198,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "scoreManager.h",
               "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\scoreManager.h",
               "RelativeDocumentMoniker": "scripts\\public\\scoreManager.h",
@@ -222,7 +222,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "settings.cpp",
               "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\settings.cpp",
               "RelativeDocumentMoniker": "scripts\\private\\settings.cpp",
@@ -234,7 +234,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "settings.h",
               "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\settings.h",
               "RelativeDocumentMoniker": "scripts\\public\\settings.h",
@@ -246,7 +246,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "leetlib.h",
               "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\lib\\leetlib.h",
               "RelativeDocumentMoniker": "lib\\leetlib.h",
@@ -294,7 +294,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "enemy.cpp",
               "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\enemy.cpp",
               "RelativeDocumentMoniker": "scripts\\private\\enemy.cpp",
@@ -330,13 +330,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "timeHandler.cpp",
               "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\timeHandler.cpp",
               "RelativeDocumentMoniker": "scripts\\private\\timeHandler.cpp",
               "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\timeHandler.cpp",
               "RelativeToolTip": "scripts\\private\\timeHandler.cpp",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAwwD4AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwD4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-08-02T10:48:41.975Z",
               "EditorCaption": ""
@@ -355,15 +355,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 0,
               "Title": "main.cpp",
               "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\main.cpp",
               "RelativeDocumentMoniker": "scripts\\main.cpp",
               "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\main.cpp",
               "RelativeToolTip": "scripts\\main.cpp",
-              "ViewState": "AgIAAF8AAAAAAAAAAAAswHEAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-08-02T09:04:48.536Z"
+              "WhenOpened": "2025-08-02T09:04:48.536Z",
+              "EditorCaption": ""
             }
           ]
         }
