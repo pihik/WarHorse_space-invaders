@@ -1,0 +1,11 @@
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\lib\leetlib.cpp;C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\Debug\leetlib.obj
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\main.cpp;C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\Debug\main.obj
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\bullet.cpp;C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\Debug\bullet.obj
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\enemy.cpp;C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\Debug\enemy.obj
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\gameEvents.cpp;C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\Debug\gameEvents.obj
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\scoreManager.cpp;C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\Debug\scoreManager.obj
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\player.cpp;C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\Debug\player.obj
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\sequencer.cpp;C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\Debug\sequencer.obj
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\settings.cpp;C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\Debug\settings.obj
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\textSpritesHandler.cpp;C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\Debug\textSpritesHandler.obj
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\timeHandler.cpp;C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\Debug\timeHandler.obj

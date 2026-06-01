@@ -1,0 +1,56 @@
+﻿cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+  timeHandler.cpp
+  textSpritesHandler.cpp
+  settings.cpp
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\textSpritesHandler.cpp(58,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\textSpritesHandler.cpp(58,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  sequencer.cpp
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\sequencer.cpp(36,9): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\sequencer.cpp(49,31): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\sequencer.cpp(50,31): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  player.cpp
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\player.cpp(59,80): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\player.cpp(59,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\player.cpp(59,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\player.cpp(70,36): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\player.cpp(70,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\player.cpp(109,69): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  scoreManager.cpp
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\scoreManager.cpp(40,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\scoreManager.cpp(40,32): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\scoreManager.cpp(53,15): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\scoreManager.cpp(56,13): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\scoreManager.cpp(70,19): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  gameEvents.cpp
+  enemy.cpp
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\enemy.cpp(45,87): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\enemy.cpp(45,61): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\enemy.cpp(45,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\enemy.cpp(45,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\enemy.cpp(50,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\enemy.cpp(50,36): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\enemy.cpp(66,22): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\enemy.cpp(67,22): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\enemy.cpp(69,26): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\enemy.cpp(70,27): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\enemy.cpp(117,57): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\enemy.cpp(118,53): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\scripts\private\enemy.cpp(124,58): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
+  bullet.cpp
+  main.cpp
+  leetlib.cpp
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\lib\dx\include\strsafe.h(5595,16): warning C4996: '_vsnprintf': This function or variable may be unsafe. Consider using _vsnprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file 'lib/leetlib.cpp')
+  
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\lib\dx\include\strsafe.h(5635,16): warning C4996: '_vsnwprintf': This function or variable may be unsafe. Consider using _vsnwprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file 'lib/leetlib.cpp')
+  
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\lib\dx\include\strsafe.h(5719,24): warning C4996: '_vsnprintf': This function or variable may be unsafe. Consider using _vsnprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file 'lib/leetlib.cpp')
+  
+C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\lib\dx\include\strsafe.h(5871,24): warning C4996: '_vsnwprintf': This function or variable may be unsafe. Consider using _vsnwprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file 'lib/leetlib.cpp')
+  
+  Generating Code...
+leetlib.obj : warning LNK4075: ignoring '/EDITANDCONTINUE' due to '/SAFESEH' specification
+  leet.vcxproj -> C:\Users\adria\Desktop\WarHorse_Test\WarHorse_space-invaders\Debug\leet.exe

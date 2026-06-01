@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\timeHandler.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\private\\timeHandler.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\private\\enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\lib\\leetlib.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:lib\\leetlib.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\settings.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\public\\settings.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\settings.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\private\\settings.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\scoreManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\public\\scoreManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\cache\\highscore.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:cache\\highscore.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\sequencer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\private\\sequencer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\gameEvents.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\private\\gameEvents.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\scoreManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\private\\scoreManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\bullet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\private\\bullet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\textSpritesHandler.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\private\\textSpritesHandler.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\private\\player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\public\\player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\TimeHandler.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\public\\TimeHandler.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\textSpritesHandler.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\public\\textSpritesHandler.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\leet.vcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:leet.vcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\gameEvents.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\public\\gameEvents.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\bullet.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\public\\bullet.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\public\\enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\sequencer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5917092B-72EA-42E6-8E41-FF366F3AB837}|leet.vcxproj|solutionrelative:scripts\\public\\sequencer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 19,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "textSpritesHandler.h",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\textSpritesHandler.h",
+              "RelativeDocumentMoniker": "scripts\\public\\textSpritesHandler.h",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\textSpritesHandler.h",
+              "RelativeToolTip": "scripts\\public\\textSpritesHandler.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-05T17:08:19.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "textSpritesHandler.cpp",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\textSpritesHandler.cpp",
+              "RelativeDocumentMoniker": "scripts\\private\\textSpritesHandler.cpp",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\textSpritesHandler.cpp",
+              "RelativeToolTip": "scripts\\private\\textSpritesHandler.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwC4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-05T15:04:27.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "gameEvents.h",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\gameEvents.h",
+              "RelativeDocumentMoniker": "scripts\\public\\gameEvents.h",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\gameEvents.h",
+              "RelativeToolTip": "scripts\\public\\gameEvents.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-05T15:07:41.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "gameEvents.cpp",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\gameEvents.cpp",
+              "RelativeDocumentMoniker": "scripts\\private\\gameEvents.cpp",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\gameEvents.cpp",
+              "RelativeToolTip": "scripts\\private\\gameEvents.cpp",
+              "ViewState": "AgIAACAAAAAAAAAAAAAewBQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-05T15:07:27.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "sequencer.h",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\sequencer.h",
+              "RelativeDocumentMoniker": "scripts\\public\\sequencer.h",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\sequencer.h",
+              "RelativeToolTip": "scripts\\public\\sequencer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-04T07:54:00.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "sequencer.cpp",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\sequencer.cpp",
+              "RelativeDocumentMoniker": "scripts\\private\\sequencer.cpp",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\sequencer.cpp",
+              "RelativeToolTip": "scripts\\private\\sequencer.cpp",
+              "ViewState": "AgIAAFEAAAAAAAAAAAASwDUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-04T07:53:48.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "highscore.txt",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\cache\\highscore.txt",
+              "RelativeDocumentMoniker": "cache\\highscore.txt",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\cache\\highscore.txt",
+              "RelativeToolTip": "cache\\highscore.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-08-03T19:29:06.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "leet.vcproj",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\leet.vcproj",
+              "RelativeDocumentMoniker": "leet.vcproj",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\leet.vcproj",
+              "RelativeToolTip": "leet.vcproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-03T10:45:38.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "scoreManager.h",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\scoreManager.h",
+              "RelativeDocumentMoniker": "scripts\\public\\scoreManager.h",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\scoreManager.h",
+              "RelativeToolTip": "scripts\\public\\scoreManager.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-03T07:53:43.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "scoreManager.cpp",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\scoreManager.cpp",
+              "RelativeDocumentMoniker": "scripts\\private\\scoreManager.cpp",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\scoreManager.cpp",
+              "RelativeToolTip": "scripts\\private\\scoreManager.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-03T07:48:56.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "settings.cpp",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\settings.cpp",
+              "RelativeDocumentMoniker": "scripts\\private\\settings.cpp",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\settings.cpp",
+              "RelativeToolTip": "scripts\\private\\settings.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-02T13:27:01.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "settings.h",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\settings.h",
+              "RelativeDocumentMoniker": "scripts\\public\\settings.h",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\settings.h",
+              "RelativeToolTip": "scripts\\public\\settings.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-02T13:26:48.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "leetlib.h",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\lib\\leetlib.h",
+              "RelativeDocumentMoniker": "lib\\leetlib.h",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\lib\\leetlib.h",
+              "RelativeToolTip": "lib\\leetlib.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-02T13:20:33.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "bullet.h",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\bullet.h",
+              "RelativeDocumentMoniker": "scripts\\public\\bullet.h",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\bullet.h",
+              "RelativeToolTip": "scripts\\public\\bullet.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-02T09:25:45.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "bullet.cpp",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\bullet.cpp",
+              "RelativeDocumentMoniker": "scripts\\private\\bullet.cpp",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\bullet.cpp",
+              "RelativeToolTip": "scripts\\private\\bullet.cpp",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAewFgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-02T08:00:55.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "enemy.h",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\enemy.h",
+              "RelativeDocumentMoniker": "scripts\\public\\enemy.h",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\enemy.h",
+              "RelativeToolTip": "scripts\\public\\enemy.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-02T09:25:31.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "enemy.cpp",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\enemy.cpp",
+              "RelativeDocumentMoniker": "scripts\\private\\enemy.cpp",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\enemy.cpp",
+              "RelativeToolTip": "scripts\\private\\enemy.cpp",
+              "ViewState": "AgIAADYAAAAAAAAAAAAewDoAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-02T08:01:58.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "player.h",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\player.h",
+              "RelativeDocumentMoniker": "scripts\\public\\player.h",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\player.h",
+              "RelativeToolTip": "scripts\\public\\player.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-02T09:38:34.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "player.cpp",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\player.cpp",
+              "RelativeDocumentMoniker": "scripts\\private\\player.cpp",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\player.cpp",
+              "RelativeToolTip": "scripts\\private\\player.cpp",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAuwHkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-02T08:01:37.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "timeHandler.cpp",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\timeHandler.cpp",
+              "RelativeDocumentMoniker": "scripts\\private\\timeHandler.cpp",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\private\\timeHandler.cpp",
+              "RelativeToolTip": "scripts\\private\\timeHandler.cpp",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-02T10:48:41.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "timeHandler.h",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\timeHandler.h",
+              "RelativeDocumentMoniker": "scripts\\public\\timeHandler.h",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\public\\timeHandler.h",
+              "RelativeToolTip": "scripts\\public\\timeHandler.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-02T10:48:55.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\main.cpp",
+              "RelativeDocumentMoniker": "scripts\\main.cpp",
+              "ToolTip": "C:\\Users\\adria\\Desktop\\WarHorse_Test\\WarHorse_space-invaders\\scripts\\main.cpp",
+              "RelativeToolTip": "scripts\\main.cpp",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAswHEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-02T09:04:48.536Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

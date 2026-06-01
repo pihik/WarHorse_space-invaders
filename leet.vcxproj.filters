@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="library">
+      <UniqueIdentifier>{a0ecec79-1bbe-4208-92ba-06494d80745f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="scripts\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\leetlib.cpp">
+      <Filter>library</Filter>
+    </ClCompile>
+    <ClCompile Include="scripts\private\player.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="scripts\private\bullet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="scripts\private\enemy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="scripts\private\scoreManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="scripts\private\timeHandler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="scripts\private\settings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="scripts\private\textSpritesHandler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="scripts\private\sequencer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="scripts\private\gameEvents.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="lib\leetlib.h">
+      <Filter>library</Filter>
+    </ClInclude>
+    <ClInclude Include="scripts\public\bullet.h" />
+    <ClInclude Include="scripts\public\enemy.h" />
+    <ClInclude Include="scripts\public\scoreManager.h" />
+    <ClInclude Include="scripts\public\player.h" />
+    <ClInclude Include="scripts\public\timeHandler.h" />
+    <ClInclude Include="scripts\public\settings.h" />
+    <ClInclude Include="scripts\public\textSpritesHandler.h" />
+    <ClInclude Include="scripts\public\sequencer.h" />
+    <ClInclude Include="scripts\public\gameEvents.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="leet.vcproj" />
+    <None Include="UpgradeLog.htm" />
+    <None Include="UpgradeLog2.htm" />
+    <None Include="fmod.dll" />
+    <None Include="sfx\8_bit_explosion.aiff" />
+    <None Include="sfx\8_bit_laser.aiff" />
+    <None Include="sfx\peu.aiff" />
+    <None Include="sfx\heartbeat_loop.ogg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="gfx\zlet.png" />
+    <Image Include="gfx\alet.png" />
+    <Image Include="gfx\Big Invader.png" />
+    <Image Include="gfx\blet.png" />
+    <Image Include="gfx\bullet.png" />
+    <Image Include="gfx\clet.png" />
+    <Image Include="gfx\dlet.png" />
+    <Image Include="gfx\elet.png" />
+    <Image Include="gfx\flet.png" />
+    <Image Include="gfx\glet.png" />
+    <Image Include="gfx\hlet.png" />
+    <Image Include="gfx\ilet.png" />
+    <Image Include="gfx\jlet.png" />
+    <Image Include="gfx\klet.png" />
+    <Image Include="gfx\Little Invader.png" />
+    <Image Include="gfx\llet.png" />
+    <Image Include="gfx\mlet.png" />
+    <Image Include="gfx\nlet.png" />
+    <Image Include="gfx\num0.png" />
+    <Image Include="gfx\num1.png" />
+    <Image Include="gfx\num2.png" />
+    <Image Include="gfx\num3.png" />
+    <Image Include="gfx\num4.png" />
+    <Image Include="gfx\num5.png" />
+    <Image Include="gfx\num6.png" />
+    <Image Include="gfx\num7.png" />
+    <Image Include="gfx\num8.png" />
+    <Image Include="gfx\num9.png" />
+    <Image Include="gfx\num10.png" />
+    <Image Include="gfx\olet.png" />
+    <Image Include="gfx\plet.png" />
+    <Image Include="gfx\qlet.png" />
+    <Image Include="gfx\rlet.png" />
+    <Image Include="gfx\slet.png" />
+    <Image Include="gfx\tlet.png" />
+    <Image Include="gfx\ulet.png" />
+    <Image Include="gfx\vlet.png" />
+    <Image Include="gfx\wlet.png" />
+    <Image Include="gfx\xlet.png" />
+    <Image Include="gfx\ylet.png" />
+    <Image Include="gfx\hearth.png" />
+    <Image Include="gfx\sequences\explosion\explosion6.png" />
+    <Image Include="gfx\sequences\explosion\explosion1.png" />
+    <Image Include="gfx\sequences\explosion\explosion2.png" />
+    <Image Include="gfx\sequences\explosion\explosion3.png" />
+    <Image Include="gfx\sequences\explosion\explosion4.png" />
+    <Image Include="gfx\sequences\explosion\explosion5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="cache\highscore.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="sfx\steady_bass_loop.wav" />
+    <Media Include="sfx\static.wav" />
+    <Media Include="sfx\drums_loop.wav" />
+  </ItemGroup>
+</Project>
